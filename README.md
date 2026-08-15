@@ -12,11 +12,9 @@ Reading & Attention Monitoring: Detects reading behavior and estimates gaze-base
 The goal is to build a lightweight multimodal pipeline capable of understanding who is speaking and whether the user is actively reading/attending.
 
 Key Features
-Real-time audio-visual processing
-Audio-visual synchronization
-Speaker verification
-Reading detection
-Gaze-based attention estimation
-Multimodal decision making
-Modular pipeline architecture
-Pipeline
+- Real-time audio-visual processing
+- Audio-visual synchronization
+- Speaker verification
+- Reading detection
+- Gaze-based attention estimation
+- Multimodal decision making
